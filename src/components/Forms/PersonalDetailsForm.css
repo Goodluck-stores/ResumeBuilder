@@ -1,0 +1,194 @@
+.form-section {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.form-section h2 {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.photo-upload-section {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.photo-container {
+  margin-bottom: 1rem;
+}
+
+.photo-preview {
+  position: relative;
+  display: inline-block;
+}
+
+.profile-photo {
+  width: 150px;
+  /* height: 100px; */
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid #667eea;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.remove-photo-btn {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: #ff4757;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+}
+
+.remove-photo-btn:hover {
+  background: #ff3838;
+}
+
+.photo-placeholder {
+  width: 150px;
+  height: 200px;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #f8f9fa;
+  margin: 0 auto;
+  transition: border-color 0.3s;
+}
+
+.photo-placeholder:hover {
+  border-color: #667eea;
+}
+
+.photo-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.photo-placeholder p {
+  font-size: 0.875rem;
+  color: #666;
+  margin: 0;
+}
+
+.photo-input {
+  display: none;
+}
+
+.photo-upload-btn {
+  display: inline-block;
+  background: #667eea;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.3s;
+  margin-top: 1rem;
+}
+
+.photo-upload-btn:hover {
+  background: #5a6fd8;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Dark mode styles */
+body.dark-mode .form-section {
+  background: #2d2d2d;
+  color: #e0e0e0;
+}
+
+body.dark-mode .form-section h2 {
+  color: #e0e0e0;
+}
+
+body.dark-mode .form-group label {
+  color: #e0e0e0;
+}
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+  background: #3d3d3d;
+  border-color: #555;
+  color: #e0e0e0;
+}
+
+body.dark-mode .form-group input:focus,
+body.dark-mode .form-group textarea:focus {
+  border-color: #667eea;
+}
+
+body.dark-mode .photo-placeholder {
+  background: #3d3d3d;
+  border-color: #555;
+}
+
+body.dark-mode .photo-placeholder p {
+  color: #b0b0b0;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .form-section {
+    padding: 1.5rem;
+  }
+  
+  .profile-photo {
+    width: 120px;
+    height: 160px;
+  }
+  
+  .photo-placeholder {
+    width: 120px;
+    height: 160px;
+  }
+}

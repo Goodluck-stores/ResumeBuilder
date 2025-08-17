@@ -1,0 +1,119 @@
+.classic-template {
+  background: white;
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: 'Times New Roman', serif;
+  line-height: 1.5;
+  color: #333;
+}
+
+.classic-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #333;
+  padding-bottom: 1rem;
+}
+
+.name {
+  font-size: 2rem;
+  margin: 0 0 0.5rem 0;
+  font-weight: bold;
+}
+
+.contact-info {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.classic-template section {
+  margin-bottom: 1.5rem;
+}
+
+.classic-template h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.25rem;
+}
+
+.classic-template h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+  color: #333;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.date {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.institution,
+.company,
+.issuer {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 0.25rem;
+}
+
+.description,
+.responsibilities,
+.project-description {
+  margin: 0.5rem 0;
+  color: #555;
+}
+
+.responsibilities,
+.project-description {
+  padding-left: 1.5rem;
+}
+
+.responsibilities li,
+.project-description li {
+  margin-bottom: 0.25rem;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-item {
+  background: none;
+  padding: 0;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.skill-item:not(:last-child)::after {
+  content: " | ";
+  color: #666;
+}
+
+.project-link {
+  color: #0066cc;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
+@media print {
+  .classic-template {
+    box-shadow: none;
+    margin: 0;
+    padding: 1rem;
+  }
+}

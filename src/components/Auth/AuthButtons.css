@@ -1,0 +1,87 @@
+.auth-buttons {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.auth-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-btn {
+  background: transparent;
+  color: #667eea;
+  border: 1px solid #667eea;
+}
+
+.login-btn:hover {
+  background: #667eea;
+  color: white;
+}
+
+.signup-btn {
+  background: #667eea;
+  color: white;
+  border: 1px solid #667eea;
+}
+
+.signup-btn:hover {
+  background: #5a6fd8;
+}
+
+.logout-btn {
+  background: #ff6b6b;
+  color: white;
+  border: 1px solid #ff6b6b;
+}
+
+.logout-btn:hover {
+  background: #ff5252;
+}
+
+/* Dark mode styles */
+body.dark-mode .login-btn {
+  color: #667eea;
+  border-color: #667eea;
+}
+
+body.dark-mode .login-btn:hover {
+  background: #667eea;
+  color: white;
+}
+
+body.dark-mode .signup-btn {
+  background: #667eea;
+  border-color: #667eea;
+}
+
+body.dark-mode .signup-btn:hover {
+  background: #5a6fd8;
+}
+
+body.dark-mode .logout-btn {
+  background: #ff6b6b;
+  border-color: #ff6b6b;
+}
+
+body.dark-mode .logout-btn:hover {
+  background: #ff5252;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .auth-buttons {
+    gap: 0.25rem;
+  }
+  
+  .auth-btn {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.75rem;
+  }
+}
